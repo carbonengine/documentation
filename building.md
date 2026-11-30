@@ -55,7 +55,7 @@ It is often nessecary to change presets for local use. You can do this by creati
       },
       "cacheVariables": {
         "VCPKG_INSTALL_OPTIONS": "--x-buildtrees-root=C:/buildtrees"
-      },
+      }
     }
   ]
 }
